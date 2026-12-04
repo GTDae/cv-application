@@ -68,6 +68,7 @@ describe("GeneralInfo", () => {
     render(<Harness start={blank} />);
     expect(screen.getByLabelText(/Full name/)).toHaveValue("");
     expect(screen.queryByRole("button", { name: "Cancel" })).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Your CV");
   });
 
   it("will not submit without the required fields", async () => {

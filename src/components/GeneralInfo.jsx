@@ -11,6 +11,8 @@ export default function GeneralInfo({ info, onSave }) {
   if (isEditing) {
     return (
       <header className="cv-header">
+        {/* The page keeps a main heading while the name is being edited. */}
+        <h1 className="visually-hidden">{info.name || "Your CV"}</h1>
         <SectionForm
           legend="General information"
           fields={generalFields}

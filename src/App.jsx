@@ -21,7 +21,7 @@ export default function App() {
 
   return (
     <>
-      <div className="toolbar no-print">
+      <header className="toolbar no-print">
         <p className="app-name">CV Builder</p>
         <div className="toolbar-actions">
           <button type="button" onClick={() => replaceCv(blankCv)}>
@@ -34,7 +34,7 @@ export default function App() {
             Print
           </button>
         </div>
-      </div>
+      </header>
 
       <main className="sheet" key={sheetKey}>
         <GeneralInfo info={cv.general} onSave={(general) => setCv({ ...cv, general })} />
