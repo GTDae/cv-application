@@ -1,0 +1,124 @@
+/* The sheet of paper. */
+.sheet {
+  width: min(100% - 2rem, 50rem);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: var(--paper);
+  color: var(--paper-text);
+  border-radius: 4px;
+}
+
+.cv-header {
+  padding-bottom: 1.25rem;
+  border-bottom: 3px solid var(--paper-accent);
+}
+
+.cv-header h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0.5rem 0 0.75rem;
+  color: var(--paper-muted);
+  overflow-wrap: anywhere;
+}
+
+.sheet a {
+  color: var(--paper-accent);
+}
+
+.cv-section {
+  margin-top: 1.75rem;
+}
+
+.cv-section h2 {
+  margin: 0 0 0.75rem;
+  color: var(--paper-accent);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.entry {
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--paper-line);
+}
+
+.entry h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.entry p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.entry .when,
+.empty {
+  color: var(--paper-muted);
+  font-size: 0.95rem;
+}
+
+.entry ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.entry-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.sheet button {
+  padding: 0.35rem 0.8rem;
+  background: transparent;
+  border: 1px solid var(--paper-muted);
+  border-radius: 4px;
+  color: var(--paper-text);
+  cursor: pointer;
+}
+
+.sheet button:hover {
+  background: #e8efec;
+}
+
+.sheet button.primary {
+  background: var(--paper-accent);
+  border-color: var(--paper-accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.sheet button.primary:hover {
+  background: #084f2b;
+}
+
+.sheet button.danger {
+  border-color: var(--paper-danger);
+  color: var(--paper-danger);
+}
+
+.sheet button.add {
+  margin-top: 0.5rem;
+}
+
+@media print {
+  .sheet {
+    width: auto;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .entry {
+    break-inside: avoid;
+  }
+}
