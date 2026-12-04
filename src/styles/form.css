@@ -1,0 +1,63 @@
+.section-form fieldset {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem 1rem;
+  border: 1px solid var(--paper-line);
+  border-radius: 4px;
+  background: #f1f5f3;
+  min-width: 0;
+}
+
+.section-form legend {
+  padding-inline: 0.4rem;
+  font-weight: 700;
+}
+
+.field {
+  margin-top: 0.75rem;
+}
+
+.field label {
+  display: block;
+  font-weight: 600;
+}
+
+.field .required {
+  color: var(--paper-muted);
+  font-weight: 400;
+}
+
+.field input,
+.field textarea {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  margin-top: 0.2rem;
+  padding: 0.45rem 0.6rem;
+  background: #fff;
+  border: 1px solid var(--paper-muted);
+  border-radius: 4px;
+  color: var(--paper-text);
+}
+
+.field textarea {
+  max-width: none;
+  resize: vertical;
+}
+
+.hint {
+  margin: 0.2rem 0 0;
+  color: var(--paper-muted);
+  font-size: 0.9rem;
+}
+
+.form-error {
+  margin: 0.75rem 0 0;
+  color: var(--paper-danger);
+  font-weight: 600;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
