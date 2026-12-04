@@ -2,6 +2,8 @@
 
 A page where you fill in your details and get a CV you can print. Built for [The Odin Project](https://www.theodinproject.com/lessons/node-path-react-new-cv-application)'s React course, the first React project.
 
+![The CV Builder with a sample CV filled in](docs/screenshot.jpg)
+
 **Live:** https://gtdae.github.io/cv-application/
 
 ## What it does
